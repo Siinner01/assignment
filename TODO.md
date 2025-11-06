@@ -1,0 +1,11 @@
+- [x] Create screen_a.dart with ScreenA widget
+- [x] Create screen_b.dart with ScreenB widget
+- [x] Create screen_c.dart with ScreenC widget
+- [x] Add navigation button in ScreenA to go to ScreenB
+- [x] Add navigation button in ScreenB to go to ScreenC
+- [x] Add Phrase and Hashtags text fields and Submit button to ScreenC
+- [x] Highlight #hashtags in Phrase field in different color
+- [x] Automatically populate hashtags from Phrase field into Hashtags field
+- [x] On Submit, display phrase and hashtags in Screen B with hashtags highlighted in different color
+- [x] Add Done button on Screen B to go back to Screen A with congratulations pop-up
+- [x] Implement hashtag highlighting in Phrase TextField using RichText overlay
